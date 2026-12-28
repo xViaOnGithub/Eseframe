@@ -33,10 +33,17 @@
       }
     },
     {
-      "label": "Tutorials & Documentation",
+      "label": "API Tutorials & Documentation",
       "action": {
         "type": "minecraft:show_dialog",
         "dialog": "eseframe_api-v1:docs/index"
+      }
+    },
+    {
+      "label": "Module Documentation",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "eseframe:modules"
       }
     }
   ]
