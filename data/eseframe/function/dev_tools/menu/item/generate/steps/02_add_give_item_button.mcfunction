@@ -1,1 +1,0 @@
-$data modify storage eseframe:cache session.dev_tools.menu.item.generate.dialog.actions append value {label:"$(id)",tooltip:"$(namespace):$(id)",width:150,action:{type:"minecraft:dynamic/run_command",template:"function eseframe:registry/item/give/run {id:\"$(id)\",namespace:\"$(namespace)\",count:\"$(stringified_dialog_macro)\"}"}}

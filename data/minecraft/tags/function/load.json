@@ -23,6 +23,6 @@
         "eseframe:registry/recipe/process/run",
 
 
-        "eseframe:dev_tools/menu/item/generate/run"
+        "eseframe-creative_menu:menu/item/generate/run"
     ]
 }

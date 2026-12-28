@@ -1,0 +1,1 @@
+function eseframe-creative_menu:menu/item/show/steps/01_show_dialog_from_macro with storage eseframe-creative_menu:generated item

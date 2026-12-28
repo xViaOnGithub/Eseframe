@@ -45,6 +45,13 @@
         "type": "minecraft:show_dialog",
         "dialog": "eseframe:modules"
       }
+    },
+    {
+      "label": "Creative Menu",
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger eseframe_creative_menu.open_trigger"
+      }
     }
   ]
 }

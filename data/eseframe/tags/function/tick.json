@@ -2,6 +2,7 @@
     "replace": false,
     "values": [
         "eseframe:clear_cache/tick",
+        "eseframe-creative_menu:tick",
         "#eseframe-item_callbacks:tick"
     ] 
 }

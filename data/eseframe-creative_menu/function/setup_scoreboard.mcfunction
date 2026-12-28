@@ -1,0 +1,2 @@
+scoreboard objectives remove eseframe_creative_menu.open_trigger
+scoreboard objectives add eseframe_creative_menu.open_trigger trigger
