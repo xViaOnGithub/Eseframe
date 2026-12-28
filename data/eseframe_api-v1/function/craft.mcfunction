@@ -1,2 +1,2 @@
-$execute if predicate {condition:"minecraft:value_check",value:$(block),range:1} run return run function eseframe:registry/recipe/crafting/block/attempt {id:"$(id)",namespace:"$(addon)"}
-$return run function eseframe:registry/recipe/crafting/player/attempt {id:"$(id)",namespace:"$(addon)"}
+$execute if predicate {condition:"minecraft:value_check",value:$(block),range:1} run return run function eseframe-crafting:recipe/block/attempt {id:"$(id)",namespace:"$(addon)"}
+$return run function eseframe-crafting:recipe/player/attempt {id:"$(id)",namespace:"$(addon)"}

@@ -1,5 +1,6 @@
 {
     "values": [
+        "eseframe-crafting:docs/index",
         "eseframe-item_callbacks:docs/index",
         "eseframe-item_loot_table_generator:docs/index",
         "eseframe-item_proxies:docs/index"
