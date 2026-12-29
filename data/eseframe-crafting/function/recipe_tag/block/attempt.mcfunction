@@ -1,1 +1,1 @@
-$function eseframe:util/list_loop/run {function:"eseframe-crafting:recipe_tag/block/steps/01",list_path:'storage eseframe:registry recipe_tag[{id:"$(id)",namespace:"$(namespace)"}].recipes',pass_index:false}
+$function eseframe-utils:list_loop/run {function:"eseframe-crafting:recipe_tag/block/steps/01",list_path:'storage eseframe:registry recipe_tag[{id:"$(id)",namespace:"$(namespace)"}].recipes',pass_index:false}

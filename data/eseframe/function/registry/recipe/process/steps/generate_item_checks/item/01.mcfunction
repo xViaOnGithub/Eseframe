@@ -28,10 +28,10 @@ data modify storage eseframe:cache tick.registry.recipe.process.Step02.generated
 ## Components & Predicates
 
 # add all components to item predicate and item test
-$function eseframe:util/list_loop/run {pass_index:false,list_path:"storage eseframe:cache tick.registry.recipe.process.Step01.all_ingredients[$(index)].components",function:"eseframe:registry/recipe/process/steps/generate_item_checks/item/02"}
+$function eseframe-utils:list_loop/run {pass_index:false,list_path:"storage eseframe:cache tick.registry.recipe.process.Step01.all_ingredients[$(index)].components",function:"eseframe:registry/recipe/process/steps/generate_item_checks/item/02"}
 
 # add all predicates to item predicate and item test
-$function eseframe:util/list_loop/run {pass_index:false,list_path:"storage eseframe:cache tick.registry.recipe.process.Step01.all_ingredients[$(index)].predicates",function:"eseframe:registry/recipe/process/steps/generate_item_checks/item/03"}
+$function eseframe-utils:list_loop/run {pass_index:false,list_path:"storage eseframe:cache tick.registry.recipe.process.Step01.all_ingredients[$(index)].predicates",function:"eseframe:registry/recipe/process/steps/generate_item_checks/item/03"}
 
 
 
@@ -52,7 +52,7 @@ data modify storage eseframe:cache tick.registry.recipe.process.Step02.generated
 
 
 # Combine strings in generated item predicate list into one item predicate string
-function eseframe:util/list_concat/run {list_path:"storage eseframe:cache tick.registry.recipe.process.Step02.generated.item_predicate"}
+function eseframe-utils:list_concat/run {list_path:"storage eseframe:cache tick.registry.recipe.process.Step02.generated.item_predicate"}
 
 
 return 1

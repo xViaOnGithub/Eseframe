@@ -4,6 +4,7 @@
         "eseframe-creative_menu:docs/index",
         "eseframe-item_callbacks:docs/index",
         "eseframe-item_loot_table_generator:docs/index",
-        "eseframe-item_proxies:docs/index"
+        "eseframe-item_proxies:docs/index",
+        "eseframe-utils:docs/index"
     ]
 }

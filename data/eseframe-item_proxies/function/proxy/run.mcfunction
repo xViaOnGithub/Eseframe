@@ -3,11 +3,11 @@
 
 # Get a list of item proxies in player's inventory
 data modify storage eseframe-item_proxies:_cache loop set value {index:0,function:"eseframe-item_proxies:proxy/steps/01_find_all_item_proxies"}
-execute store result storage eseframe-item_proxies:_cache loop.max_index int 1 run function eseframe:util/get_list_highest_index/run {list_path:"entity @s Inventory"}
-function eseframe:util/loop/start with storage eseframe-item_proxies:_cache loop
+execute store result storage eseframe-item_proxies:_cache loop.max_index int 1 run function eseframe-utils:get_list_highest_index/run {list_path:"entity @s Inventory"}
+function eseframe-utils:loop/start with storage eseframe-item_proxies:_cache loop
 
 # For each unique item proxy found, clear all of that proxy and give an equal amount of the custom item it points to 
-function eseframe:util/list_loop/run {pass_index:false,function:"eseframe-item_proxies:proxy/steps/03_clear_and_replace_proxies",list_path:"storage eseframe-item_proxies:_cache proxies_found"}
+function eseframe-utils:list_loop/run {pass_index:false,function:"eseframe-item_proxies:proxy/steps/03_clear_and_replace_proxies",list_path:"storage eseframe-item_proxies:_cache proxies_found"}
 
 
 ## Cleanup

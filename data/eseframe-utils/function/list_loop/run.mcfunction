@@ -14,7 +14,7 @@
 #       mid-loop modifications might result in skipped or repeated entries!
 
 
-# storage path: eseframe:cache tick.util.list_loop
+# storage path: eseframe-utils:_cache list_loop
 # scoreboard:   eseframe.util.list_loop
 
 
@@ -23,8 +23,8 @@
 $execute unless data $(list_path)[] run return fail
 
 # Set the initial index to 0, copy $(function) and $(list_path) to the loop macro
-$data modify storage eseframe:cache tick.util.list_loop.StartMacro set value {function:"$(function)",list_path:'$(list_path)',pass_index:"$(pass_index)",index:0}
+$data modify storage eseframe-utils:_cache list_loop.StartMacro set value {function:"$(function)",list_path:'$(list_path)',pass_index:"$(pass_index)",index:0}
 
 
 # Run the main loop and pass on the return code
-return run function eseframe:util/list_loop/steps/01_repeat with storage eseframe:cache tick.util.list_loop.StartMacro
+return run function eseframe-utils:list_loop/steps/01_repeat with storage eseframe-utils:_cache list_loop.StartMacro

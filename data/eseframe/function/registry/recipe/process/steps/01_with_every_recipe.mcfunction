@@ -33,7 +33,7 @@ $data modify storage eseframe:cache tick.registry.recipe.process.Step01.all_ingr
 $data modify storage eseframe:cache tick.registry.recipe.process.Step01.final_recipe_entry_data set value {id:"$(id)",namespace:"$(namespace)"}
 
 # Loop through each ingredient, generating data based on each ingredient and storing it to storage eseframe:cache tick.registry.recipe.process.Step01.final_recipe_entry_data
-function eseframe:util/list_loop/run {list_path:"storage eseframe:cache tick.registry.recipe.process.Step01.all_ingredients",function:"eseframe:registry/recipe/process/steps/02_for_every_ingredient",pass_index:true}
+function eseframe-utils:list_loop/run {list_path:"storage eseframe:cache tick.registry.recipe.process.Step01.all_ingredients",function:"eseframe:registry/recipe/process/steps/02_for_every_ingredient",pass_index:true}
 
 
 ## Append final output to the custom recipe registry

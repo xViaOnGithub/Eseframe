@@ -1,0 +1,2 @@
+$data modify storage eseframe-utils:_cache list_concat.ListEntry set from $(ListPath)[$(Index)]
+function eseframe-utils:list_concat/steps/03_combine_strings with storage eseframe-utils:_cache list_concat

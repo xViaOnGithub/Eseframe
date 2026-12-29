@@ -23,6 +23,6 @@ execute unless data storage eseframe:registry item[] run return 0
 data modify storage eseframe-creative_menu:generated item.dialog set value {type:"minecraft:multi_action",inputs:[{type:"minecraft:number_range",key:"count",label:{text:"Item Count"},start:1,end:64,step:1,initial:1,width:300}],can_close_with_escape:1,title:"Eseframe Creative Menu (Items)",actions:[],exit_action:{label:{translate:"gui.back"}}}
 
 # Add a button to the menu for each registered item
-function eseframe:util/list_loop/run {pass_index:false,function:"eseframe-creative_menu:menu/item/generate/steps/01_prepare_macro",list_path:"storage eseframe:registry item"}
+function eseframe-utils:list_loop/run {pass_index:false,function:"eseframe-creative_menu:menu/item/generate/steps/01_prepare_macro",list_path:"storage eseframe:registry item"}
 
 return 1

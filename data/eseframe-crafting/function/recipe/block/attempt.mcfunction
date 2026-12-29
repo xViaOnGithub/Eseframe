@@ -11,14 +11,14 @@ $execute unless data storage eseframe:registry recipe[{id:"$(id)",namespace:"$(n
 
 
 # Check if all the ingredients are present
-$execute store result storage eseframe-crafting:_cache recipe.block.RecipeCheckResult byte 1 run function eseframe:util/list_loop/run {pass_index:false,function:"eseframe-crafting:recipe/block/steps/01_check_ingredient",list_path:'storage eseframe:registry recipe[{id:"$(id)",namespace:"$(namespace)"}].ingredient_item_predicates'}
+$execute store result storage eseframe-crafting:_cache recipe.block.RecipeCheckResult byte 1 run function eseframe-utils:list_loop/run {pass_index:false,function:"eseframe-crafting:recipe/block/steps/01_check_ingredient",list_path:'storage eseframe:registry recipe[{id:"$(id)",namespace:"$(namespace)"}].ingredient_item_predicates'}
 
 # Return fail if ingredient check failed
 execute if predicate {condition:"minecraft:value_check",value:{type:"minecraft:storage",storage:"eseframe-crafting:_cache",path:"recipe.block.RecipeCheckResult"},range:0} run return fail
 
 
 # Clear items?
-$function eseframe:util/list_loop/run {pass_index:false,function:"eseframe-crafting:recipe/block/steps/02_clear_ingredient",list_path:'storage eseframe:registry recipe[{id:"$(id)",namespace:"$(namespace)"}].ingredient_item_predicates'}
+$function eseframe-utils:list_loop/run {pass_index:false,function:"eseframe-crafting:recipe/block/steps/02_clear_ingredient",list_path:'storage eseframe:registry recipe[{id:"$(id)",namespace:"$(namespace)"}].ingredient_item_predicates'}
 
 # Give results
 $loot spawn ~ ~ ~ loot $(namespace):eseframe_api-v1/recipe/$(id)
